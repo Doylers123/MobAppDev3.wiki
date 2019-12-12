@@ -16,5 +16,5 @@ I also started my tutorial screen where the user can get used to the games funct
 # Entry 2 - week 6 - October 21th, 2019
 
 Finished tutorial level today. Used sample sprites that I quickly made using Gimp while I was waiting for my sprites so that i could make a rough example of what the level would look like. Added platforms and a ground and a Castle entry also. 
-Firstly I had to get the camera to follow my character as he moves and i found a tutorial(https://www.youtube.com/watch?v=2jTY11Am0Ig&t=219s) which smoothly follows the player.
+Firstly I had to get the camera to follow my character as he moves and i found a [tutorial](https://www.youtube.com/watch?v=2jTY11Am0Ig&t=219s) which smoothly follows the player.
 
