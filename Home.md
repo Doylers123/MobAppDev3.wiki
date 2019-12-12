@@ -8,6 +8,6 @@ The game is a side-scrolling Platformer where the user controls a character who 
 
 ### Test Cases
 
-https://docs.google.com/spreadsheets/d/1g64TBOzh3-hOlpdX39At7gwobSm-TuDbRUJa1j1SIKE/edit#gid=0
+https://docs.google.com/spreadsheets/d/1g64TBOzh3-hOlpdX39At7gwobSm-TuDbRUJa1j1SIKE/edit?usp=sharing
 
 
