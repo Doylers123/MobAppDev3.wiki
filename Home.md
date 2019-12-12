@@ -6,4 +6,8 @@ This wiki will cover the development of my Unity game. It is to be developed for
 
 The game is a side-scrolling Platformer where the user controls a character who was sent to clear out a castle with a few monsters in it along with a giant Slime monster. It is inspired by games like Mario and Castlevania.
 
+### Test Cases
+
+https://docs.google.com/spreadsheets/d/1g64TBOzh3-hOlpdX39At7gwobSm-TuDbRUJa1j1SIKE/edit#gid=0
+
 
